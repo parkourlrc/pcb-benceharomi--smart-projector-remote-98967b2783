@@ -94,7 +94,7 @@
   (pad "4" smd rect (at 1.2 0.95) (size 0.8 0.55) (layers "F.Cu" "F.Mask") (tstamp 5e7de256-25bf-40f0-a01a-16d75ce621b3))
   (pad "5" smd rect (at 1.2 0) (size 0.8 0.55) (layers "F.Cu" "F.Mask") (tstamp 3febb0f6-7e6b-4bbf-a3d1-00f4350fcdf2))
   (pad "6" smd rect (at 1.2 -0.95) (size 0.8 0.55) (layers "F.Cu" "F.Mask") (tstamp bba064c0-0458-4009-b95d-81b871279477))
-  (model "${KIPRJMOD}/libs/PMN280ENEAX/PMN280ENEAX.step"
+  (model "${KIPRJMOD}/../libs/PMN280ENEAX/PMN280ENEAX.step"
     (offset (xyz 0 0 0))
     (scale (xyz 1 1 1))
     (rotate (xyz -90 0 0))

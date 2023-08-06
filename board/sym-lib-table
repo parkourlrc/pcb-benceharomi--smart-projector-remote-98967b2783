@@ -1,8 +1,0 @@
-(sym_lib_table
-  (version 7)
-  (lib (name "SFH_4045N")(type "KiCad")(uri "${KIPRJMOD}/libs/SFH_4045N/SFH_4045N.kicad_sym")(options "")(descr "High Power Infrared Emitter (940 nm)"))
-  (lib (name "PMN280ENEAX")(type "KiCad")(uri "${KIPRJMOD}/libs/PMN280ENEAX/PMN280ENEAX.kicad_sym")(options "")(descr "100 V, N-channel Trensch MOSFET"))
-  (lib (name "2060-452_998-404")(type "KiCad")(uri "${KIPRJMOD}/libs/2060-452_998-404/2060-452_998-404.kicad_sym")(options "")(descr "2 Position Wire-To-Board Terminal Block"))
-  (lib (name "ESP32-WROOM-32E-N16")(type "KiCad")(uri "${KIPRJMOD}/libs/ESP32-WROOM-32E-N16/ESP32-WROOM-32E-N16.kicad_sym")(options "")(descr "ESP32 module with 2.4 GHz Wi­Fi and Bluetooth® + Bluetooth LE"))
-  (lib (name "BD33IC0MEFJ-CE2")(type "KiCad")(uri "${KIPRJMOD}/libs/BD33IC0MEFJ-CE2/BD33IC0MEFJ-CE2.kicad_sym")(options "")(descr "Linear Voltage Regulator IC Positive Fixed 1 Output 1A 8-HTSOP-J"))
-)

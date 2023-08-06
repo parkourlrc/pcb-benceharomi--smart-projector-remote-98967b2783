@@ -150,7 +150,7 @@
       )
     )
   )
-  (model "${KIPRJMOD}/libs/ESP32-WROOM-32E-N16/ESP32-WROOM-32E-N16.step"
+  (model "${KIPRJMOD}/../libs/ESP32-WROOM-32E-N16/ESP32-WROOM-32E-N16.step"
     (offset (xyz 0 0 0))
     (scale (xyz 1 1 1))
     (rotate (xyz -90 0 0))

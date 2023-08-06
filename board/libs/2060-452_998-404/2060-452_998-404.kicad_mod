@@ -45,7 +45,7 @@
   (pad "1" smd rect (at 5.25 -2) (size 3.5 2) (layers "F.Cu" "F.Paste" "F.Mask") (tstamp 5e1f04f1-e5c0-415e-a311-9952f6b83215))
   (pad "2" smd rect (at -4 2) (size 6 2) (layers "F.Cu" "F.Paste" "F.Mask") (tstamp 41db89ee-0ded-479e-8f87-38c3d44ea8b2))
   (pad "2" smd rect (at 5.25 2) (size 3.5 2) (layers "F.Cu" "F.Paste" "F.Mask") (tstamp 80746295-b765-4045-87df-d517e9e97618))
-  (model "${KIPRJMOD}/libs/2060-452_998-404/2060-452_998-404.step"
+  (model "${KIPRJMOD}/../libs/2060-452_998-404/2060-452_998-404.step"
     (offset (xyz -6.4 -4 0))
     (scale (xyz 1 1 1))
     (rotate (xyz -90 0 180))

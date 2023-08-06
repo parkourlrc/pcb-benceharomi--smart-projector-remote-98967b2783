@@ -78,7 +78,7 @@
   (pad "7" smd roundrect (at 2.655 -0.635) (size 1.61 0.66) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.08) (tstamp a1022234-6154-4f36-9ff3-cad1cd89e8a7))
   (pad "8" smd roundrect (at 2.655 -1.905) (size 1.61 0.66) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.08) (tstamp a9e23dc4-67bc-481b-9f9a-6e75e8f5f8c3))
   (pad "9" smd rect (at 0 0) (size 2.4 3.2) (layers "F.Cu" "F.Mask") (tstamp e2455c89-1561-4da7-98b2-faff126be9a6))
-  (model "${KIPRJMOD}/libs/BD33IC0MEFJ-CE2/BD33IC0MEFJ-CE2.STEP"
+  (model "${KIPRJMOD}/../libs/BD33IC0MEFJ-CE2/BD33IC0MEFJ-CE2.STEP"
     (offset (xyz 0 0 0))
     (scale (xyz 1 1 1))
     (rotate (xyz -90 0 0))

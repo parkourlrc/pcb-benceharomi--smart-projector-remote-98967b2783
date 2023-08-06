@@ -63,7 +63,7 @@
     (stroke (width 0.2) (type solid)) (fill none) (layer "F.Fab") (tstamp 084d45fa-38ca-4280-99c5-875c4b0eb53f))
   (pad "1" smd rect (at -1.35 0) (size 0.9 1.4) (layers "F.Cu" "F.Paste" "F.Mask") (tstamp 09a06b60-c7d5-422d-be59-500bc43c1456))
   (pad "2" smd rect (at 1.35 0) (size 0.9 1.4) (layers "F.Cu" "F.Paste" "F.Mask") (tstamp 9a725598-fa9d-48e5-935f-79ed5c003fb2))
-  (model "${KIPRJMOD}/libs/SFH_4045N/SFH_4045N.step"
+  (model "${KIPRJMOD}/../libs/SFH_4045N/SFH_4045N.step"
     (offset (xyz 0 0 0.5))
     (scale (xyz 1 1 1))
     (rotate (xyz 180 0 0))
