@@ -1,0 +1,18 @@
+Id,Designator,Footprint,Quantity,Designation,Part No.,Datasheet
+1,U3,BD33IC0MEFJ-CE2,1,BD33IC0MEFJ-CE2,BD33IC0MEFJ-CE2,https://fscdn.rohm.com/en/products/databook/datasheet/ic/power/linear_regulator/bd33ic0mefj-c-e.pdf
+2,"R4,R7,R3",R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,3,10k,CRG0603F10K,https://www.te.com/commerce/DocumentDelivery/DDEController?Action=showdoc&DocId=Data+Sheet%7F1773204%7FG%7Fpdf%7FEnglish%7FENG_DS_1773204_G.pdf%7F1676480-200
+3,"C3,C4",C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,2,4.7uF,GRT188R6YA475KE13D,https://www.mouser.co.uk/datasheet/2/281/1/GRT188R6YA475KE13_01A-3158664.pdf
+4,R8,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,1,100k,ESR03EZPF1003,https://www.mouser.co.uk/datasheet/2/348/ROHM_S_A0011075102_1-2563252.pdf
+5,"R6,R5,R9",R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,3,5.1k,ESR03EZPF5101,https://www.mouser.co.uk/datasheet/2/348/ROHM_S_A0011075102_1-2563252.pdf
+6,"H3,H2,H1,H4",MountingHole_3.2mm_M3_Pad,4,MountingHole_Pad,-,-
+7,J2,2060-452_998-404,1,2060-452_998-404,2060-452/998-404,https://www.farnell.com/datasheets/2646176.pdf
+8,U2,QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm,1,CP2102N-Axx-xQFN24,CP2102N-A01-GQFN24,https://www.mouser.co.uk/datasheet/2/368/cp2102n_datasheet-1634912.pdf
+9,"C2,C5,C1",C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,3,100nF,,
+10,R2,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,1,R,,
+11,"Q2,Q3",SOT-23,2,MMBT5551L,MMBT5551LT1G,https://www.mouser.co.uk/datasheet/2/308/1/MMBT5550LT1_D-2315984.pdf
+12,J1,USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,1,USB_C_Receptacle_USB2.0,USB4105-GF-A,https://www.mouser.co.uk/datasheet/2/837/Global_Connector_Technology_usb4105-3106202.pdf
+13,D1,SFH_4045N,1,SFH_4045N,SFH 4045N,https://www.farnell.com/datasheets/2711872.pdf
+14,U1,ESP32-WROOM-32E-N16,1,ESP32-WROOM-32E-N16,ESP32-WROOM-32E-N16,https://www.mouser.co.uk/datasheet/2/891/esp32_wroom_32e_esp32_wroom_32ue_datasheet_en-1855879.pdf
+15,Q1,PMN280ENEAX,1,PMN280ENEAX,PMN280ENEAX,https://www.mouser.co.uk/datasheet/2/916/PMN280ENEA-1588544.pdf
+16,R1,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,1,220,ESR03EZPF2200,https://www.mouser.co.uk/datasheet/2/348/ROHM_S_A0011075102_1-2563252.pdf
+17,SW1,SW_SPST_Tactile_Schurter_1301.9315_6.00x6.00_1.45P,1,SW_Push,1301.9315 Schurter,https://www.mouser.co.uk/datasheet/2/358/typ_6x6_mm_tact_switches-1275689.pdf
