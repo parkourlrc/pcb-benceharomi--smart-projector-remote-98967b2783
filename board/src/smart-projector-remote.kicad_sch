@@ -5,7 +5,7 @@
   (paper "A4")
 
   (title_block
-    (title "Alexa Projector Remote")
+    (title "Smart Projector Remote")
     (date "2023-08-06")
     (rev "1.0.0")
     (company "Bence Haromi")
@@ -2204,7 +2204,7 @@
     (pin "1" (uuid 9e4d6a07-731b-4909-affa-2f037a21bb49))
     (pin "2" (uuid c8f816d1-18f4-400c-97f1-e63a02ce52ca))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "R2") (unit 1)
         )
@@ -2229,7 +2229,7 @@
     )
     (pin "1" (uuid c1744474-6d0d-43fe-b66f-bb5f9cf986bd))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "#PWR016") (unit 1)
         )
@@ -2304,7 +2304,7 @@
     (pin "38" (uuid 10e27bfd-5179-4400-ab0b-080d8a548917))
     (pin "39" (uuid 9a83311b-4cac-4d93-a2e3-3847637617fe))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "U1") (unit 1)
         )
@@ -2329,7 +2329,7 @@
     )
     (pin "1" (uuid c69a972c-6d59-4e2f-8558-55e9961404f3))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "#PWR013") (unit 1)
         )
@@ -2377,7 +2377,7 @@
     (pin "7" (uuid f72db3cd-733c-4855-8d47-9ba7728368aa))
     (pin "9" (uuid ce8145fe-4e18-414a-bf5e-539b5f9ad788))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "U3") (unit 1)
         )
@@ -2403,7 +2403,7 @@
     (pin "1" (uuid 66a54766-752d-4399-85b1-9100b5074c9e))
     (pin "2" (uuid 691257ba-e5de-4a78-99b7-89fb2d72de00))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "SW1") (unit 1)
         )
@@ -2429,7 +2429,7 @@
     (pin "1" (uuid 911e19fe-c337-4a77-bfd0-6c18fcad05f0))
     (pin "2" (uuid 7952fcfe-b314-4b88-85ed-a639d0b231b5))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "R3") (unit 1)
         )
@@ -2455,7 +2455,7 @@
     (pin "1" (uuid bc26636d-9211-41e4-b56d-f24a692f31ea))
     (pin "2" (uuid 2f424d53-fc6a-44bd-8b34-0ef62d6ff115))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "C2") (unit 1)
         )
@@ -2480,7 +2480,7 @@
     )
     (pin "1" (uuid 75905680-24b3-4d0d-96c7-3a97f79dacbb))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "H3") (unit 1)
         )
@@ -2505,7 +2505,7 @@
     )
     (pin "1" (uuid 6a01d32d-d0fb-4072-b9b1-aa5378d3be00))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "#PWR011") (unit 1)
         )
@@ -2530,7 +2530,7 @@
     )
     (pin "1" (uuid a81356ed-be8f-42b1-b5f3-af4640a3e8e9))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "#PWR017") (unit 1)
         )
@@ -2571,7 +2571,7 @@
     (pin "1" (uuid b94f2995-aeac-4590-aa07-fa771c9edea4))
     (pin "2" (uuid 5a7ec1d1-2030-48cd-b3bf-ec478d5f95a1))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "J2") (unit 1)
         )
@@ -2597,7 +2597,7 @@
     (pin "1" (uuid f9f3625c-d97a-4a4f-b3b4-e0b3385ca40b))
     (pin "2" (uuid 1e4ab63f-87d4-44f5-973a-2b928cbefbdf))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "C3") (unit 1)
         )
@@ -2622,7 +2622,7 @@
     )
     (pin "1" (uuid 3891a8d9-9ca0-4b37-911b-e7b32ddfa685))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "#PWR02") (unit 1)
         )
@@ -2648,7 +2648,7 @@
     (pin "1" (uuid 4c308851-927e-47de-b5f6-f15f0ba11955))
     (pin "2" (uuid 2098ace5-9374-411d-9a6a-a8c205b71293))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "C4") (unit 1)
         )
@@ -2684,7 +2684,7 @@
     (pin "5" (uuid b36b9881-835e-4b34-ae0f-43f4a4dac4a5))
     (pin "6" (uuid ee160ed8-2eaf-46de-9f0b-efdd38e36eb0))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "Q1") (unit 1)
         )
@@ -2710,7 +2710,7 @@
     (pin "1" (uuid 2309567f-e2f5-4f8f-97ba-1a1c8fabeea7))
     (pin "2" (uuid b838b716-73d8-4942-8d42-1850e7266c48))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "R8") (unit 1)
         )
@@ -2736,7 +2736,7 @@
     (pin "1" (uuid a469d9d0-0bba-42ec-9217-0b8a9ee6160b))
     (pin "2" (uuid 9eb76bc7-5d74-40a8-adb7-a5b0d203d1e9))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "R6") (unit 1)
         )
@@ -2762,7 +2762,7 @@
     (pin "1" (uuid 9fe7bbd7-d2db-48a3-9aa5-0ee17faa88ea))
     (pin "2" (uuid bcdad67d-3c0d-41b9-8d84-426b9f23899a))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "R1") (unit 1)
         )
@@ -2787,7 +2787,7 @@
     )
     (pin "1" (uuid 136be304-f51b-4e31-b480-d8ad56d7380f))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "#PWR018") (unit 1)
         )
@@ -2812,7 +2812,7 @@
     )
     (pin "1" (uuid 8eebe6c0-4b87-4f8c-bebf-7b1a03bcb404))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "#PWR021") (unit 1)
         )
@@ -2837,7 +2837,7 @@
     )
     (pin "1" (uuid feca1979-4f20-4efb-b437-45d9c426a1c6))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "#PWR015") (unit 1)
         )
@@ -2862,7 +2862,7 @@
     )
     (pin "1" (uuid 37071a1b-a92b-4417-a6fb-94dc5a90183e))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "#PWR03") (unit 1)
         )
@@ -2887,7 +2887,7 @@
     )
     (pin "1" (uuid 58575bd7-caf5-44e8-ade5-8176bf9b312e))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "#PWR09") (unit 1)
         )
@@ -2912,7 +2912,7 @@
     )
     (pin "1" (uuid 68e778f8-ae33-41b6-9645-067138d6d12b))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "#PWR023") (unit 1)
         )
@@ -2937,7 +2937,7 @@
     )
     (pin "1" (uuid 091c81aa-2002-484e-8c98-298ce6247756))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "#FLG03") (unit 1)
         )
@@ -2963,7 +2963,7 @@
     (pin "1" (uuid f2fe8a81-b795-45ec-8a9f-dba17d1c3a3c))
     (pin "2" (uuid 44fd4c5e-6454-4855-a900-0f5b3bace649))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "C1") (unit 1)
         )
@@ -2989,7 +2989,7 @@
     (pin "1" (uuid 388f539a-bd98-43ff-8c1e-2222a4c2debc))
     (pin "2" (uuid 745c94eb-2b94-48cf-85c3-2c3483e13a15))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "C5") (unit 1)
         )
@@ -3014,7 +3014,7 @@
     )
     (pin "1" (uuid 7b84d30f-e422-46ad-9aed-ecda0aa0ae67))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "#PWR019") (unit 1)
         )
@@ -3039,7 +3039,7 @@
     )
     (pin "1" (uuid be15c1c9-985b-4dff-b680-185348adbbec))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "#PWR01") (unit 1)
         )
@@ -3064,7 +3064,7 @@
     )
     (pin "1" (uuid 962bc255-646d-4c45-8a83-6ccf7ddd8bfd))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "H4") (unit 1)
         )
@@ -3089,7 +3089,7 @@
     )
     (pin "1" (uuid 2af758bc-f7a5-40a4-bfc0-65d9861ed450))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "#PWR08") (unit 1)
         )
@@ -3130,7 +3130,7 @@
     (pin "B9" (uuid 7fde40bd-9dd8-4a1f-b81c-5bedba662bf6))
     (pin "S1" (uuid 517bfa6b-0033-403f-b474-d651e7cfc9bb))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "J1") (unit 1)
         )
@@ -3155,7 +3155,7 @@
     )
     (pin "1" (uuid f65361b0-d0b6-4d6d-8161-15e5df3932f9))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "#FLG02") (unit 1)
         )
@@ -3180,7 +3180,7 @@
     )
     (pin "1" (uuid 138e052a-ad82-43f8-8dce-c4f72c5aa036))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "#PWR05") (unit 1)
         )
@@ -3205,7 +3205,7 @@
     )
     (pin "1" (uuid 9f27b98c-a62c-4b1b-9e80-5cd4d6bafcdc))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "#PWR010") (unit 1)
         )
@@ -3230,7 +3230,7 @@
     )
     (pin "1" (uuid 62656e07-99ae-48c5-8364-878b30ac26e4))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "#PWR06") (unit 1)
         )
@@ -3255,7 +3255,7 @@
     )
     (pin "1" (uuid 2e143545-b9cd-464d-bb4e-4778bb35524d))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "#PWR07") (unit 1)
         )
@@ -3282,7 +3282,7 @@
     (pin "2" (uuid 38c3b811-85c5-4e37-a550-178795e4da79))
     (pin "3" (uuid 8632d990-4a35-4bc1-a1d9-fbf795135e06))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "Q3") (unit 1)
         )
@@ -3307,7 +3307,7 @@
     )
     (pin "1" (uuid 4128ab00-47ac-4d53-9738-833c0385680c))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "H1") (unit 1)
         )
@@ -3333,7 +3333,7 @@
     (pin "1" (uuid 30ab24c2-52f7-410b-a5da-1dd7b5c2e174))
     (pin "2" (uuid b29fc138-37ff-4186-bf12-ca9937372fd4))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "R5") (unit 1)
         )
@@ -3359,7 +3359,7 @@
     (pin "1" (uuid ff16cf57-e56b-4483-a9ef-8eefba084464))
     (pin "2" (uuid 158785b5-3c21-4b46-9b77-5af24a8fddc7))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "R7") (unit 1)
         )
@@ -3384,7 +3384,7 @@
     )
     (pin "1" (uuid 610d8db8-c990-4e6e-b010-f482fd1c1add))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "#PWR012") (unit 1)
         )
@@ -3409,7 +3409,7 @@
     )
     (pin "1" (uuid a2c18bfa-1f1d-409d-bf9b-a817303caaf0))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "#PWR014") (unit 1)
         )
@@ -3435,7 +3435,7 @@
     (pin "1" (uuid a2e52333-27fa-469a-b30f-9d97a87d3f33))
     (pin "2" (uuid 3deefb97-88e1-4597-a030-6fdb1e644408))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "R4") (unit 1)
         )
@@ -3460,7 +3460,7 @@
     )
     (pin "1" (uuid 9da09db8-5eef-43f1-9215-1feba4900233))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "#PWR020") (unit 1)
         )
@@ -3485,7 +3485,7 @@
     )
     (pin "1" (uuid e9f6f71c-c611-4731-b9ce-5f170622bd64))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "H2") (unit 1)
         )
@@ -3512,7 +3512,7 @@
     (pin "2" (uuid a26238a2-e863-4b15-82b8-1fd41e110495))
     (pin "3" (uuid e7ea9f2b-62d0-46c7-9955-24cdf39f9368))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "Q2") (unit 1)
         )
@@ -3550,7 +3550,7 @@
     (pin "1" (uuid 0f35bfff-3d25-4c1c-970e-cf59600fe2f8))
     (pin "2" (uuid 584485be-f6f0-4914-8fda-2134018b7d3a))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "D1") (unit 1)
         )
@@ -3575,7 +3575,7 @@
     )
     (pin "1" (uuid 90d95fa2-c506-4d5e-aab7-9037f55ad91f))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "#PWR022") (unit 1)
         )
@@ -3624,7 +3624,7 @@
     (pin "8" (uuid a5f6b99d-07d1-49fb-b932-70af3b2738b0))
     (pin "9" (uuid 3f58f654-1632-4b26-9935-3aa8769d3b88))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "U2") (unit 1)
         )
@@ -3650,7 +3650,7 @@
     (pin "1" (uuid 7494c00e-688d-4615-8fd6-b7b315a30804))
     (pin "2" (uuid cfc307d6-625f-4f3f-a6dc-6526adf70725))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "R9") (unit 1)
         )
@@ -3675,7 +3675,7 @@
     )
     (pin "1" (uuid 15ec40f8-dedc-45af-9fd6-062ec5fe19a1))
     (instances
-      (project "alexa-projector-remote"
+      (project "smart-projector-remote"
         (path "/273050d5-ef2c-4d46-8625-0b2a6000f8df"
           (reference "#PWR04") (unit 1)
         )
